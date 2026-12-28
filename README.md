@@ -26,6 +26,10 @@ _Polarized_Scientists_instructions.pdf_
 
 A detailed description of survey and experimental instructions used across general population, journalist, and scientist samples.
 
+**Replication zip**
+
+https://www.dropbox.com/scl/fi/2x76en2k1xot5m86izgaf/Polarized_Scientists_replication_package_2026-12-28.zip?rlkey=qyutcroqf4wg9o86vzftpqlwk&st=onhlic3j&dl=0
+
 **Citation**
 
 If you use or reference these materials, please cite:
